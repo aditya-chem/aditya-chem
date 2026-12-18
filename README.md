@@ -39,6 +39,8 @@ My primary research interest is Synthetic Organic Chemistry and Computer-Aided D
 ## Connect With Me
 
 - **LinkedIn:** [Aditya Saha](https://www.linkedin.com/in/aditya-saha-b6a399331/)
+- **ORCID:** [Aditya Saha](https://orcid.org/0009-0005-0452-1342)
+
 
 ---
 
